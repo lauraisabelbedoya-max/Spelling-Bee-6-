@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Fredoka', 'Outfit', system-ui, sans-serif;
+  }
+}
+
+.font-fredoka {
+  font-family: 'Fredoka', cursive, sans-serif;
+}
+
+.font-outfit {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Classroom Projector Optimizations */
+.text-shadow-lg {
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.6);
+}
+
+.text-shadow-glow {
+  text-shadow: 0 0 12px rgba(250, 204, 21, 0.8), 0 2px 4px rgba(0,0,0,0.8);
+}
+
+/* Custom pulse and float animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(1deg); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes bounce-gentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-bounce-gentle {
+  animation: bounce-gentle 2s ease-in-out infinite;
+}
+

@@ -1,0 +1,6 @@
+{
+  "name": "Spelling English - I.E. Bello Horizonte",
+  "description": "Aplicación educativa de deletreo en inglés para sexto grado con la docente Laura Isabel Bedoya en la I.E. Bello Horizonte.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
